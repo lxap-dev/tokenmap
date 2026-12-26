@@ -1,0 +1,27 @@
+{
+  "name": "tokenmap",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A map of any GitHub repo or folder by tokens. See which files fill the context window of your AI agent.",
+  "keywords": [
+    "tokens",
+    "context-window",
+    "llm",
+    "claude-code",
+    "cursor",
+    "treemap",
+    "visualization",
+    "developer-tools"
+  ],
+  "license": "MIT",
+  "author": "Lxap",
+  "homepage": "https://lxap-dev.github.io/tokenmap/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lxap-dev/tokenmap.git"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

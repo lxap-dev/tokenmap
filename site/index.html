@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://api.github.com">
+<title>tokenmap: See what fills your AI context window</title>
+<meta name="description" content="A map of any GitHub repo or folder by tokens. Find the files that eat the context window of your AI agent.">
+<link rel="canonical" href="https://lxap-dev.github.io/tokenmap/">
+<meta property="og:title" content="tokenmap: See what fills your AI context window">
+<meta property="og:description" content="A map of any GitHub repo or folder by tokens. Find the files that eat the context window of your AI agent.">
+<meta property="og:url" content="https://lxap-dev.github.io/tokenmap/">
+<meta property="og:image" content="https://lxap-dev.github.io/tokenmap/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header><a class="brand" href="./">tokenmap</a><a href="https://github.com/lxap-dev/tokenmap">Code on GitHub</a></header>
+<main>
+<h1>What is eating your context window?</h1>
+<p class="lead">Every file of a repo, drawn as large as the tokens it costs. Find the heavy ones before your AI agent reads them.</p>
+<form class="controls" id="form"><label class="grow"><span>GitHub repo</span><input id="repo" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="owner/repo or a link" required></label><button class="main">Draw map</button><label class="button">Use a folder<input class="file" id="folder" type="file" webkitdirectory></label></form>
+<p class="status" id="status" role="status">Try <a href="?repo=expressjs/express">expressjs/express</a>, <a href="?repo=vuejs/core">vuejs/core</a> or <a href="?repo=sharkdp/bat">sharkdp/bat</a>.</p>
+<section id="result" hidden><div class="sum"><p><strong id="total"></strong> <span id="what"></span></p><div id="windows"></div></div>
+<nav id="crumbs" aria-label="Folder"></nav><div id="map"></div><div id="legend"></div>
+<div class="heavy"><h2>Heaviest files here</h2><ol id="top"></ol></div></section>
+<noscript><p class="status bad">This tool needs JavaScript.</p></noscript>
+</main>
+<footer><p>Token counts are estimates from file sizes. In a test with eight repos most were within 10 % of a real tokenizer, see the README. A folder you choose stays on this device.</p><p>Free and open source, made by <a href="https://github.com/lxap-dev">Lxap</a>.</p></footer>
+</body>
+</html>
