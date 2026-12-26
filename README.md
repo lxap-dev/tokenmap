@@ -2,6 +2,8 @@
 
 **What is eating your context window?**
 
+▶ **[Watch the 30-second video](https://youtube.com/shorts/Z5uMwof1iPo)**
+
 ![tokenmap showing vuejs/core as a map of its folders](site/preview.png)
 
 **[Open tokenmap in your browser](https://lxap-dev.github.io/tokenmap/)**, nothing to install.
